@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0051/T/v1
+canonical_location: https://kanripo.org/bkk/KR6e0051/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 度諸佛境界智光嚴經
+  identifiers:
+    krp: KR6e0051
+    cbeta: T10n0302
+    cbeta_old_id: T10n0302
+    authorityid: CA0000800
+    json_key: T0302
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T10/T10n0302.xml
+    old_id: T10n0302
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0051_000-T.yaml, hash: 'sha256:378de5f3812b4ef687c9013b420926b19942a4f6c8a1a1a368347e7df140b9cf'}
+  - {seq: 1, filename: KR6e0051_001-T.yaml, hash: 'sha256:fa2d9cdbb32a2628264b83864e14c8e5546e076725edca9e4f7bf34dde88898a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0051_000-T.markers.yaml, hash: 'sha256:c7f407316981158bdcd03ed44d2eab2b644672cbe45bf5aed5405532ad9cc606'}
+  - {seq: 1, role: markers, filename: assets/KR6e0051_001-T.markers.yaml, hash: 'sha256:6dc71ddda0640a3c831fe99571e86fd80396a16c5e3655e10698020d7dd7a852'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0051_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7682
+  label: 度諸佛境界智光嚴經
+  type: juan
+  level: 1
+hash: sha256:835133a5bf0ffae15c214649c5199feb4e7151259b30c33bbb8544771da94f81

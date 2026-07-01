@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR6e0051/v1
+canonical_location: https://kanripo.org/bkk/KR6e0051/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 度諸佛境界智光嚴經
+  identifiers:
+    alt_id:
+    - T10n0302
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T10/T10n0302.xml
+    old_id: T10n0302
+  edition:
+    short: bkk
+editions:
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: 聖
+  label: 聖
+  source_xml_id: wit4
+- short: 聖乙
+  label: 聖乙
+  source_xml_id: wit5
+- short: 明
+  label: 明
+  source_xml_id: wit6
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0051_000.yaml, hash: 'sha256:378de5f3812b4ef687c9013b420926b19942a4f6c8a1a1a368347e7df140b9cf'}
+  - {seq: 1, filename: KR6e0051_001.yaml, hash: 'sha256:8b695fa889978f9fce076fea0f0238c591d34d6de86c0da42730305d6d298b7b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6e0051_001.markers.yaml, hash: 'sha256:8bd8883d7919ef8e613d4d5a039cf4ae9d12588299d54598a76ed2337c9b3dce'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0051_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7682
+  label: 度諸佛境界智光嚴經
+  type: juan
+  level: 1
+hash: sha256:8b8e4d466f48feacd0328e75c33ce0d356342eb97c4d70b1c17e11986f714118
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

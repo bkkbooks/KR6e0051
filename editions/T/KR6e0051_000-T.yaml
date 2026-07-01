@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6e0051/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 度諸佛境界智光嚴經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T10/T10n0302.xml
+    old_id: T10n0302
+hash: sha256:378de5f3812b4ef687c9013b420926b19942a4f6c8a1a1a368347e7df140b9cf
