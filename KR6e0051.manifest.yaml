@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0051/v1
 canonical_location: https://kanripo.org/bkk/KR6e0051/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 度諸佛境界智光嚴經
   identifiers:
@@ -40,10 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0051_000.yaml, hash: 'sha256:378de5f3812b4ef687c9013b420926b19942a4f6c8a1a1a368347e7df140b9cf'}
-  - {seq: 1, filename: KR6e0051_001.yaml, hash: 'sha256:fa2d9cdbb32a2628264b83864e14c8e5546e076725edca9e4f7bf34dde88898a'}
+  - {seq: 1, filename: KR6e0051_001.yaml, hash: 'sha256:41b51b3429ee95db0d1911f5a9447682e667b7f8710eafe329c904e63818e978'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6e0051_000.markers.yaml, hash: 'sha256:abb70f4de7559fe10daecc56d9fd1850d5980992c27d82b5fd053b89a944661d'}
-  - {seq: 1, role: markers, filename: assets/KR6e0051_001.markers.yaml, hash: 'sha256:db93a876a9141e8a1830bf1eb9e9145d3d440fb300ca0c26660407eba5b2be2c'}
+  - {seq: 1, role: markers, filename: assets/KR6e0051_001.markers.yaml, hash: 'sha256:70014f1f8631d1f252acdc88c40d39edbd1c8b8d5dc897b43747fc38360123ac'}
 table_of_contents:
 - ref:
     seq: 1
@@ -55,4 +55,7 @@ table_of_contents:
   label: 度諸佛境界智光嚴經
   type: juan
   level: 1
-hash: sha256:ac126a3d6ba44159a2598097d26192ffdb015a9dd228731b51bd8d3cc308d6ff
+hash: sha256:a14258596a7f92305aa4c17ab8314c537b07bb3ab11a41b0ae50376f40216a9f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
